@@ -1,0 +1,4 @@
+Model,Best_Params,CV_F1_Macro,Test_Accuracy,Test_Precision_Macro,Test_Recall_Macro,Test_F1_Macro,Test_F1_Weighted,Test_ROC_AUC_OVR,Class2_Recall,Class2_F1
+Logistic Regression,"{'mo_hinh__C': 10.0, 'mo_hinh__class_weight': None}",0.6893,0.8323,0.7461,0.8863,0.7828,0.8477,0.9763,0.9231,0.8727
+Decision Tree,"{'mo_hinh__class_weight': None, 'mo_hinh__max_depth': 5, 'mo_hinh__min_samples_split': 10}",0.6048,0.6646,0.6268,0.6524,0.6049,0.7076,0.7598,0.7308,0.7755
+Random Forest,"{'mo_hinh__class_weight': None, 'mo_hinh__max_depth': 15, 'mo_hinh__min_samples_split': 2, 'mo_hinh__n_estimators': 200}",0.6698,0.6708,0.6114,0.577,0.5625,0.6965,0.8439,0.5,0.619
